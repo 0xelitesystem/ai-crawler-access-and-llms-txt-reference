@@ -8,14 +8,18 @@ Allowing reputable AI crawlers makes your content eligible to be quoted and cite
 
 ## What is inside
 
-- `01-why-allow-ai-crawlers.md` what you gain by letting them in and what you lose by blocking.
-- `02-robots-txt-for-ai-bots.md` the named user-agents and how to allow or disallow each.
-- `03-the-llms-txt-standard.md` what llms.txt is, where it lives, and what goes in it.
-- `04-what-to-allow-and-what-to-block.md` a practical split between open and protected paths.
+- [01-why-allow-ai-crawlers.md](01-why-allow-ai-crawlers.md) what you gain by letting them in and what you lose by blocking.
+- [02-robots-txt-for-ai-bots.md](02-robots-txt-for-ai-bots.md) the named user-agents and how to allow or disallow each.
+- [03-the-llms-txt-standard.md](03-the-llms-txt-standard.md) what llms.txt is, where it lives, and what goes in it.
+- [04-what-to-allow-and-what-to-block.md](04-what-to-allow-and-what-to-block.md) a practical split between open and protected paths.
 
 ## The stance
 
 This reference treats AI crawler access as a visibility decision, not a security one. robots.txt is a request that well-behaved bots honor, not a lock. The default for public content you want discovered should be to allow, and the blocking you do should be specific and intentional.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
 
 ## License
 
